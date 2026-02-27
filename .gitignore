@@ -1,0 +1,7 @@
+auth.json
+auth-profiles.json
+credentials/
+**/credentials/
+*.key
+*.pem
+.env
